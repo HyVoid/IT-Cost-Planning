@@ -1,0 +1,6 @@
+{
+  "name": "IT Cost Planning & Forecast Model",
+  "description": "BU27 / AC27 / FC27 IT Cost Planning & Forecast FP&A Web Application with 5-factor variance bridge, L3M rolling forecast, and 2028-2029 P&L allocation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
