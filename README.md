@@ -1,10 +1,12 @@
 # IT Cost Planning, Variance Bridge & Forecast Model: Excel Workbook for Budget vs. Actual Analysis, Governance vs. P&L Reconciliation & Multi-Year Planning
 
-Turn fragmented IT budget and actual spreadsheets into a structured, monthly IT cost intelligence model. Built for IT Finance, FP&A Analysts, IT Controllers, and Portfolio Managers, this Power Query-driven, macro-free Excel workbook compares **Budget (`BU`)** against **Actuals (`AC`)**, isolates the five operational drivers behind cost deviations, generates a rolling **Full-Year Forecast (`FC`)**, and translates multi-year **Governance** cost targets (`FY+1`–`FY+2`) into projected **P&L** structures without manually rebuilding formulas every month.
+Turn fragmented IT budget and actual spreadsheets into a structured, monthly IT cost intelligence model.
+
+**2026 Theseus Workshop product:** This repository is the browser trial and documentation hub for an IT cost planning, budget-vs.-actual analysis, variance bridge, and rolling forecast workbook. Built for IT Finance, FP&A Analysts, IT Controllers, and Portfolio Managers, this Power Query-driven, macro-free Excel workbook compares **Budget (`BU`)** against **Actuals (`AC`)**, isolates the five operational drivers behind cost deviations, generates a rolling **Full-Year Forecast (`FC`)**, and translates multi-year **Governance** cost targets (`FY+1`–`FY+2`) into projected **P&L** structures without manually rebuilding formulas every month.
 
 **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/IT-Cost-Planning/). Explore a representative IT cost planning, five-factor variance bridge, and rolling forecast workflow in your browser with no signup and no installation. This trial demonstrates the analytical logic on sample data and does not include the full Power Query folder consolidation, offline file storage, automated audit trail, or recurring monthly refresh capabilities of the Excel workbook.
 
-**Get the Excel workbook:** [View IT Cost Planning & Forecast Model in the Workshop](https://theseusworkshop.com/l/vjnfi). Inspect the complete offline Excel workbook built for permanent financial records, repeated monthly reporting cycles, and audited management reviews (backed by a 30-day, no-questions-asked money-back guarantee).
+**Get the Excel workbook:** [View IT Cost Planning & Forecast Model in the Workshop](https://theseusworkshop.com/l/vjnfi?utm_source=github&utm_medium=repository&utm_campaign=it_cost_planning_2026&utm_content=excel_sales_page). Inspect the complete offline Excel workbook built for permanent financial records, repeated monthly reporting cycles, and audited management reviews (backed by a 30-day, no-questions-asked money-back guarantee).
 
 > **Before you start**
 > - **Recommended environment:** Desktop Microsoft Excel with Power Query (`Data -> Refresh All`), Excel Tables, and modern dynamic-array functions (`XLOOKUP`, `SUMIFS`, `FILTER`). No VBA macros or external add-ins are required.
@@ -32,7 +34,7 @@ The **Browser Trial Experience** (GitHub Pages) is a limited workflow preview de
 | **Access / Commercial Terms** | Free browser preview (no signup, no installation) | One-time purchase in the Workshop (30-day, no-questions-asked money-back guarantee) |
 | **License** | Apache 2.0 (repository source & docs) | Commercial workbook terms (see [License](#license)) |
 
-**Next step:** [Try the interactive browser trial](https://hyvoid.github.io/IT-Cost-Planning/) to see the analytical flow, or [view the Excel workbook in the Workshop](https://theseusworkshop.com/l/vjnfi) for recurring monthly IT cost control.
+**Next step:** [Try the interactive browser trial](https://hyvoid.github.io/IT-Cost-Planning/) to see the analytical flow, or [view the Excel workbook in the Workshop](https://theseusworkshop.com/l/vjnfi?utm_source=github&utm_medium=repository&utm_campaign=it_cost_planning_2026&utm_content=excel_sales_page) for recurring monthly IT cost control.
 
 ---
 
@@ -257,7 +259,7 @@ This model is maintained and refined through practical IT finance use and user f
 
 Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this workbook:** [View IT Cost Planning & Forecast Model in the Workshop](https://theseusworkshop.com/l/vjnfi)
+- **Get this workbook:** [View IT Cost Planning & Forecast Model in the Workshop](https://theseusworkshop.com/l/vjnfi?utm_source=github&utm_medium=repository&utm_campaign=it_cost_planning_2026&utm_content=excel_sales_page)
 - **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
 - **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
@@ -273,7 +275,7 @@ Theseus Workshop turns recurring operational and industry logic into editable, u
 
 The source code, browser trial experience, and documentation in this repository are licensed under the **Apache License 2.0**. You may use, modify, and distribute these repository files in accordance with the terms of the Apache License 2.0 (see the [LICENSE](./LICENSE) file for the full license text).
 
-The commercial Excel workbook (`.xlsx`) distributed through [Theseus Workshop](https://theseusworkshop.com/l/vjnfi) is governed by its Workshop commercial purchase terms and includes a 30-day, no-questions-asked money-back guarantee.
+The commercial Excel workbook (`.xlsx`) distributed through [Theseus Workshop](https://theseusworkshop.com/l/vjnfi?utm_source=github&utm_medium=repository&utm_campaign=it_cost_planning_2026&utm_content=excel_sales_page) is governed by its Workshop commercial purchase terms and includes a 30-day, no-questions-asked money-back guarantee.
 
 ---
 
@@ -281,7 +283,7 @@ The commercial Excel workbook (`.xlsx`) distributed through [Theseus Workshop](h
 
 Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-1. **Put this method to work:** [View IT Cost Planning & Forecast Model in the Workshop](https://theseusworkshop.com/l/vjnfi) to inspect the offline Excel workbook with Power Query consolidation, five-factor variance bridging, rolling forecasts, and automated audit checks.
+1. **Put this method to work:** [View IT Cost Planning & Forecast Model in the Workshop](https://theseusworkshop.com/l/vjnfi?utm_source=github&utm_medium=repository&utm_campaign=it_cost_planning_2026&utm_content=excel_sales_page) to inspect the offline Excel workbook with Power Query consolidation, five-factor variance bridging, rolling forecasts, and automated audit checks.
 2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
 3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
 4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
