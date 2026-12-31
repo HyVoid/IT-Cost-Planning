@@ -2,7 +2,7 @@
 
 Turn fragmented IT budget and actual spreadsheets into a structured, monthly IT cost intelligence model.
 
-**2026 Theseus Workshop product:** This repository is the browser trial and documentation hub for an IT cost planning, budget-vs.-actual analysis, variance bridge, and rolling forecast workbook. Built for IT Finance, FP&A Analysts, IT Controllers, and Portfolio Managers, this Power Query-driven, macro-free Excel workbook compares **Budget (`BU`)** against **Actuals (`AC`)**, isolates the five operational drivers behind cost deviations, generates a rolling **Full-Year Forecast (`FC`)**, and translates multi-year **Governance** cost targets (`FY+1`–`FY+2`) into projected **P&L** structures without manually rebuilding formulas every month.
+Built for IT Finance, FP&A Analysts, IT Controllers, and Portfolio Managers, this Power Query-driven, macro-free Excel workbook compares **Budget (`BU`)** against **Actuals (`AC`)**, isolates the five operational drivers behind cost deviations, generates a rolling **Full-Year Forecast (`FC`)**, and translates multi-year **Governance** cost targets (`FY+1`–`FY+2`) into projected **P&L** structures without manually rebuilding formulas every month.
 
 **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/IT-Cost-Planning/). Explore a representative IT cost planning, five-factor variance bridge, and rolling forecast workflow in your browser with no signup and no installation. This trial demonstrates the analytical logic on sample data and does not include the full Power Query folder consolidation, offline file storage, automated audit trail, or recurring monthly refresh capabilities of the Excel workbook.
 
